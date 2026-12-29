@@ -65,6 +65,8 @@ h3 a { color: inherit; }
 p { margin: 0 0 1rem; }
 .wrap { width: min(1180px, 92%); margin: 0 auto; }
 main { padding: 2rem 0 4rem; min-height: 60vh; }
+main section { margin: 3.2rem 0; }
+main section.hero { margin-top: 0; }
 
 /* ---------- occult divider ---------- */
 .occult { display: flex; align-items: center; gap: .8rem; color: var(--accent);
