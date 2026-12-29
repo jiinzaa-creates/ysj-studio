@@ -345,3 +345,5 @@ body.yp-open #toast { bottom: 7.4rem; }
 
 .card-img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; display:block; margin-bottom:1rem; background:#111; }
 .card-img.contain { object-fit:contain; padding:.6rem; }
+
+.founder-card img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:12px; display:block; }
