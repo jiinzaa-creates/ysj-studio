@@ -149,7 +149,7 @@ main section.hero { margin-top: 0; }
 
 /* ---------- hero ---------- */
 .hero { display: grid; gap: 2rem; align-items: center; padding: 2.5rem 0 1rem; }
-.hero-emblem { width: min(340px, 78vw); margin: 0 auto; position: relative; }
+.hero-emblem { width: min(270px, 68vw); margin: 0 auto; position: relative; }
 .hero-emblem img { border-radius: 18px; border: 1px solid var(--line); box-shadow: var(--shadow); }
 .hero-emblem::after { content: "✦"; position: absolute; top: -14px; right: 8px; color: var(--ink-faint); font-size: 1.6rem; }
 .eyebrow { font-family: var(--font-mono); font-size: .8rem; letter-spacing: .3em; text-transform: uppercase;
@@ -157,7 +157,7 @@ main section.hero { margin-top: 0; }
 .hero h1 .grad { color: var(--accent); }
 .hero .tagline { font-family: var(--font-display); font-size: 1.3rem; color: var(--ink-dim); margin-bottom: 1rem; }
 .hero-ctas { display: flex; gap: .8rem; flex-wrap: wrap; margin-top: 1.4rem; }
-@media (min-width: 900px) { .hero:has(.hero-emblem) { grid-template-columns: 1fr 1.1fr; } .hero-emblem { order: -1; } }
+@media (min-width: 900px) { .hero:has(.hero-emblem) { grid-template-columns: 1.25fr .75fr; } }
 
 /* ---------- beat cards ---------- */
 .beat-grid { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }

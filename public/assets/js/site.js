@@ -25,7 +25,7 @@
     var btn = document.getElementById("theme-toggle");
     if (btn) {
       btn.setAttribute("aria-pressed", t === "bone" ? "true" : "false");
-      btn.querySelector(".theme-label").textContent = t === "bone" ? "Void" : "Bone";
+      btn.querySelector(".theme-label").textContent = t === "bone" ? "Dark" : "Light";
     }
   }
   function initTheme() {
@@ -42,7 +42,6 @@
   /* ---------- header / footer ---------- */
   var NAV = [
     ["Services", "services.html"],
-    ["Publishing", "publishing.html"],
     ["Company", "company.html"],
     ["About", "about.html"],
     ["Contact", "contact.html"],
@@ -60,7 +59,7 @@
         "</a>" +
         '<nav class="nav" aria-label="Primary">' + links + "</nav>" +
         '<div class="header-actions">' +
-          '<button id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light and dark theme"><span class="theme-dot" aria-hidden="true"></span><span class="theme-label">Bone</span></button>' +
+          '<button id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light and dark theme"><span class="theme-dot" aria-hidden="true"></span><span class="theme-label">Light</span></button>' +
           '<button class="nav-toggle icon-btn" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">☰</button>' +
         "</div>" +
       "</div>" +
