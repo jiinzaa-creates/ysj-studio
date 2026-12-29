@@ -338,3 +338,7 @@ body.yp-open #toast { bottom: 7.4rem; }
 .mosaic .mosaic-main { grid-column:span 4; aspect-ratio:16/10; }
 .creative-panel figcaption { color:#d8d5cd; font-size:.92rem; line-height:1.5; padding:.8rem .4rem .4rem; }
 .creative-panel figcaption strong { color:#fff; letter-spacing:.16em; }
+
+.founder-split { display:grid; gap:1.6rem; align-items:center; }
+@media (min-width: 760px) { .founder-split { grid-template-columns: 240px 1fr; } }
+.founder-photo { width:100%; max-width:240px; aspect-ratio:4/5; object-fit:cover; border-radius:16px; display:block; }
