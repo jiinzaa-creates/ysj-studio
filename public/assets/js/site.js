@@ -83,7 +83,8 @@
         '<a href="contact.html?topic=technology">Free tech audit</a>' +
         '<a href="contact.html?topic=partnership">Partnerships &amp; investment</a>' +
         '<a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>' +
-        '<div class="footer-social"><a href="https://instagram.com/yessirjinza" target="_blank" rel="noopener">Instagram @yessirjinza</a></div>' +
+        '<nav aria-label="Connect"><a href="https://instagram.com/yessirjinza" target="_blank" rel="noopener">Instagram @yessirjinza</a>' +
+        '<a href="contact.html">Contact the studio</a><a href="company.html">Company &amp; vendor profile</a></nav>' +
       "</div>" +
       '<div class="wrap footer-base"><small>© ' + new Date().getFullYear() + " YSJ Studio. All rights reserved. " +
       "Produced by JINZA | YSJ Studio.</small></div>"
@@ -153,8 +154,8 @@
 
   /* ---------- init ---------- */
   document.addEventListener("DOMContentLoaded", function () {
-    initTheme();
     injectChrome();
+    initTheme();
   });
 
   window.YSJ = {
