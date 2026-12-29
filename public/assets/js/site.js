@@ -72,8 +72,8 @@
       '<div class="wrap footer-grid">' +
         '<div class="footer-brand">' +
           '<span class="brand-mark sm"><img src="assets/logos/skull-sm.jpg?v=2" alt="" aria-hidden="true"></span>' +
-          "<p><strong>YSJ Studio</strong><br>Creative &amp; technology company — Los Angeles.<br>" +
-          '<span class="credit">Technology operations · Music production · Publishing administration</span><br>' +
+          "<p><strong>YSJ Studio</strong><br>Creative technology company — Los Angeles.<br>" +
+          '<span class="credit">Original music, games &amp; digital media · Publishing &amp; technology services</span><br>' +
           '<span class="credit">City of Los Angeles registered business · RAMP vendor (prime &amp; subcontractor)</span></p>' +
         "</div>" +
         '<nav aria-label="Footer"><a href="services.html">Services</a>' +
