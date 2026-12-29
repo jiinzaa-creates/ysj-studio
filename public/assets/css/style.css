@@ -19,7 +19,7 @@
   --btn-ink: #000000;
   --shadow: 0 12px 40px rgba(0, 0, 0, .45);
   --radius: 14px;
-  --font-display: "Cinzel Decorative", "Times New Roman", serif;
+  --font-display: "Archivo", system-ui, sans-serif;
   --font-body: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", monospace;
 }
@@ -57,7 +57,7 @@ img, video { max-width: 100%; display: block; }
 a { color: var(--ink); text-decoration: none; }
 a:hover { text-decoration: underline; }
 main p a { color: var(--accent); }
-h1, h2, h3, .display { font-family: var(--font-display); line-height: 1.28; letter-spacing: .035em; }
+h1, h2, h3, .display { font-family: var(--font-display); font-weight: 800; line-height: 1.12; letter-spacing: -.015em; }
 h1 { font-size: clamp(2rem, 6vw, 3.6rem); margin: 0 0 .5rem; }
 h2 { font-size: clamp(1.4rem, 4vw, 2.1rem); margin: 0 0 1rem; }
 h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
@@ -86,7 +86,8 @@ main section.hero { margin-top: 0; }
   border: 2px solid var(--accent); box-shadow: 0 0 18px color-mix(in srgb, var(--ink) 22%, transparent); background: #000; }
 .brand-mark img { width: 100%; height: 100%; object-fit: cover; }
 .brand-mark.sm { width: 40px; height: 40px; }
-.brand-word { font-family: var(--font-display); font-size: 1.25rem; letter-spacing: .06em; }
+.brand-word { font-family: var(--font-display); font-weight: 900; font-size: 1.15rem; letter-spacing: .02em; }
+.brand-dot { display:inline-block; width:.5em; height:.5em; background:var(--accent); margin-left:.18em; }
 .brand-word span { color: var(--ink-dim); }
 .nav { display: none; gap: 1.4rem; margin-left: 1.5rem; }
 .nav a { color: var(--ink-dim); font-weight: 600; font-size: .95rem; }
@@ -118,7 +119,7 @@ main section.hero { margin-top: 0; }
 @media (min-width: 860px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
 
 /* ---------- buttons / forms ---------- */
-.btn { display: inline-block; background: var(--accent); color: #fff; border: 0; border-radius: 999px;
+.btn { display: inline-block; background: var(--ink); color: var(--bg); border: 0; border-radius: 10px;
   padding: .8rem 1.8rem; font-weight: 700; font-size: 1rem; cursor: pointer; text-align: center; }
 .btn:hover { text-decoration: none; filter: brightness(1.12); }
 .btn.ghost { background: transparent; border: 1px solid var(--ink-faint); color: var(--ink); }
@@ -155,7 +156,11 @@ main section.hero { margin-top: 0; }
 .eyebrow { font-family: var(--font-mono); font-size: .8rem; letter-spacing: .3em; text-transform: uppercase;
   color: var(--accent); margin-bottom: .8rem; }
 .hero h1 .grad { color: var(--accent); }
-.hero .tagline { font-family: var(--font-display); font-size: 1.3rem; color: var(--ink-dim); margin-bottom: 1rem; }
+.hero .tagline { font-size: 1.15rem; color: var(--ink-dim); margin-bottom: 1rem; max-width: 56ch; }
+.jinza-strip { display:flex; align-items:center; gap:1rem; background:#111; color:#eee; border-radius:14px; padding:1rem 1.2rem; margin-top:1.2rem; }
+.jinza-strip img { width:56px; height:56px; border-radius:50%; object-fit:cover; flex:none; }
+.jinza-strip b { letter-spacing:.16em; }
+.jinza-strip p { margin:.2rem 0 0; color:#c9c6bf; font-size:.95rem; }
 .hero-ctas { display: flex; gap: .8rem; flex-wrap: wrap; margin-top: 1.4rem; }
 @media (min-width: 900px) { .hero:has(.hero-emblem) { grid-template-columns: 1.25fr .75fr; } }
 
@@ -321,3 +326,15 @@ body.yp-open #toast { bottom: 7.4rem; }
 }
 .hero-emblem { animation: floaty 7s ease-in-out infinite; }
 @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+/* Brand v2 (dual brand, 2026-12-29): corporate YSJ, creative JINZA panel */
+.hero-split { display:grid; gap:2rem; align-items:center; }
+@media (min-width: 900px) { .hero-split { grid-template-columns: 1.05fr .95fr; } }
+.hero-split h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); }
+.proof-row { display:flex; flex-wrap:wrap; gap:1.1rem; margin-top:1.6rem; font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-dim); }
+.creative-panel { margin:0; background:#111; border-radius:18px; padding:.7rem; }
+.mosaic { display:grid; grid-template-columns:repeat(4,1fr); gap:.5rem; }
+.mosaic img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:10px; display:block; }
+.mosaic .mosaic-main { grid-column:span 4; aspect-ratio:16/10; }
+.creative-panel figcaption { color:#d8d5cd; font-size:.92rem; line-height:1.5; padding:.8rem .4rem .4rem; }
+.creative-panel figcaption strong { color:#fff; letter-spacing:.16em; }

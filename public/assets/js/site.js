@@ -54,12 +54,12 @@
     return (
       '<div class="wrap header-inner">' +
         '<a class="brand" href="index.html" aria-label="YSJ Studio home">' +
-          '<span class="brand-mark"><img src="assets/logos/skull-sm.jpg?v=2" alt="" aria-hidden="true"></span>' +
-          '<span class="brand-word">YSJ <span>Studio</span></span>' +
+          '' +
+          '<span class="brand-word">YSJ STUDIO<span class="brand-dot" aria-hidden="true"></span></span>' +
         "</a>" +
         '<nav class="nav" aria-label="Primary">' + links + "</nav>" +
         '<div class="header-actions">' +
-          '<button id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light and dark theme"><span class="theme-dot" aria-hidden="true"></span><span class="theme-label">Light</span></button>' +
+          '<button id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light and dark theme"><span class="theme-dot" aria-hidden="true"></span><span class="theme-label">Dark</span></button>' +
           '<button class="nav-toggle icon-btn" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">☰</button>' +
         "</div>" +
       "</div>" +
@@ -70,8 +70,8 @@
     return (
       '<div class="wrap footer-grid">' +
         '<div class="footer-brand">' +
-          '<span class="brand-mark sm"><img src="assets/logos/skull-sm.jpg?v=2" alt="" aria-hidden="true"></span>' +
-          "<p><strong>YSJ Studio</strong><br>Creative technology company — Los Angeles.<br>" +
+          '' +
+          '<p><span class="brand-word">YSJ STUDIO<span class="brand-dot" aria-hidden="true"></span></span><br>' + "Creative technology company — Los Angeles.<br>" +
           '<span class="credit">Original music, games &amp; digital media · Publishing &amp; technology services</span><br>' +
           '<span class="credit">City of Los Angeles registered business · RAMP vendor (prime &amp; subcontractor)</span></p>' +
         "</div>" +
