@@ -78,7 +78,7 @@
         '<nav aria-label="Footer"><a href="services.html">Services</a>' +
         '<a href="publishing.html">Publishing</a><a href="company.html">Company</a>' +
         '<a href="about.html">About</a><a href="contact.html">Contact</a></nav>' +
-        '<nav aria-label="More">' +
+        '<nav aria-label="More"><h4>Start</h4>' +
         '<a href="contact.html?topic=technology">Free tech audit</a>' +
         '<a href="contact.html?topic=partnership">Partnerships &amp; investment</a>' +
         '<a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>' +
