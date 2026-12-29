@@ -43,6 +43,7 @@
   var NAV = [
     ["Services", "services.html"],
     ["Publishing", "publishing.html"],
+    ["Company", "company.html"],
     ["About", "about.html"],
     ["Contact", "contact.html"],
   ];
@@ -71,12 +72,16 @@
       '<div class="wrap footer-grid">' +
         '<div class="footer-brand">' +
           '<span class="brand-mark sm"><img src="assets/logos/skull-sm.jpg?v=2" alt="" aria-hidden="true"></span>' +
-          "<p><strong>YSJ Studio</strong><br>Original production. Your next record.<br>" +
-          '<span class="credit">Produced by JINZA | YSJ Studio</span></p>' +
+          "<p><strong>YSJ Studio</strong><br>Creative &amp; technology company — Los Angeles.<br>" +
+          '<span class="credit">Technology operations · Music production · Publishing administration</span><br>' +
+          '<span class="credit">City of Los Angeles registered business · RAMP vendor (prime &amp; subcontractor)</span></p>' +
         "</div>" +
         '<nav aria-label="Footer"><a href="services.html">Services</a>' +
-        '<a href="publishing.html">Publishing</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>' +
+        '<a href="publishing.html">Publishing</a><a href="company.html">Company</a>' +
+        '<a href="about.html">About</a><a href="contact.html">Contact</a></nav>' +
         '<nav aria-label="More">' +
+        '<a href="contact.html?topic=technology">Free tech audit</a>' +
+        '<a href="contact.html?topic=partnership">Partnerships &amp; investment</a>' +
         '<a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>' +
         '<div class="footer-social"><a href="https://instagram.com/yessirjinza" target="_blank" rel="noopener">Instagram @yessirjinza</a></div>' +
       "</div>" +
@@ -87,7 +92,7 @@
   function injectChrome() {
     var page = (location.pathname.split("/").pop() || "index.html").replace(/\.html$/, "") || "index";
     var map = { index: "index.html", services: "services.html", publishing: "publishing.html",
-                about: "about.html", contact: "contact.html" };
+                company: "company.html", about: "about.html", contact: "contact.html" };
     var h = document.getElementById("site-header");
     var f = document.getElementById("site-footer");
     if (h) h.innerHTML = headerHTML(map[page] || "");

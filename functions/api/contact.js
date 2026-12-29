@@ -31,9 +31,13 @@ const CONTACT_FROM_NAME = "YSJ Studio — Contact Form";
 
 const TOPICS = {
   general: "General inquiry",
+  technology: "Technology services / managed IT",
+  website: "Website, store, or automation project",
   custom: "Custom production",
   sync: "Sync / commercial licensing",
   publishing: "Publishing administration",
+  government: "Government / subcontracting",
+  partnership: "Partnerships & investment",
   collaboration: "Collaboration",
   support: "Support",
 };

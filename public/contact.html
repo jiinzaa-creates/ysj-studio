@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact — YSJ Studio</title>
-<meta name="description" content="Contact YSJ Studio about custom production, sync and commercial licensing, publishing administration, or collaboration.">
+<meta name="description" content="Contact YSJ Studio about managed IT and technology services, websites and stores, custom production, sync licensing, publishing administration, government subcontracting, or partnerships.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Contact — YSJ Studio">
-<meta property="og:description" content="Custom production, sync, publishing administration, or collaboration — tell the studio what you're working on.">
+<meta property="og:description" content="Technology services, music production, publishing administration, subcontracting, or partnerships — tell the studio what you're working on.">
 <meta property="og:url" content="https://www.ysjstudio.run.place/contact.html">
 <meta property="og:image" content="https://www.ysjstudio.run.place/assets/logos/skull.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Cinzel+Decorative:wght@700;900&family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=7">
+<link rel="stylesheet" href="assets/css/style.css?v=8">
 <link rel="icon" href="assets/logos/skull-sm.jpg?v=2">
 </head>
 <body>
@@ -29,9 +29,13 @@
           <label for="c-topic">Topic</label>
           <select id="c-topic" name="topic">
             <option value="general">General inquiry</option>
+            <option value="technology">Technology services / managed IT (incl. free tech audit)</option>
+            <option value="website">Website, store, or automation project</option>
             <option value="custom">Custom production</option>
             <option value="sync">Sync / commercial licensing</option>
             <option value="publishing">Publishing administration</option>
+            <option value="government">Government / subcontracting</option>
+            <option value="partnership">Partnerships &amp; investment</option>
             <option value="collaboration">Collaboration</option>
             <option value="support">Support</option>
           </select>
@@ -46,7 +50,7 @@
         </div>
         <div class="field">
           <label for="c-msg">Message</label>
-          <textarea id="c-msg" name="message" rows="5" required minlength="10" placeholder="Tell us what you're working on — for custom production, include your budget if you can."></textarea>
+          <textarea id="c-msg" name="message" rows="5" required minlength="10" placeholder="Tell us what you're working on — your organization or project, what you need, and your timeline or budget if you can."></textarea>
         </div>
         <!-- Honeypot: leave blank. Bots fill it; humans never see it. -->
         <div class="field hp-field" aria-hidden="true">
@@ -60,11 +64,11 @@
     <div>
       <div class="card">
         <h2>What happens next</h2>
-        <p>Your message goes straight to the studio. We reply by email — usually within a few days. For custom production, tell us what you're making next and what your budget is, and we'll scope the record and quote it from there.</p>
+        <p>Your message goes straight to the studio. We reply by email — typically within a few business days — with next steps and, where a project is clear, a written scope and quote. Organizations can start with a free 15-minute tech audit; artists, tell us what you're making next and your budget.</p>
       </div>
       <div class="card">
         <h2>Elsewhere</h2>
-        <p>The fastest way to reach JINZA is a DM:</p>
+        <p>For music and day-to-day conversation, the fastest way to reach JINZA is a DM:</p>
         <p><a class="btn ghost small" href="https://instagram.com/yessirjinza" target="_blank" rel="noopener">Instagram @yessirjinza</a></p>
       </div>
     </div>
@@ -72,7 +76,7 @@
 </main>
 <footer id="site-footer"></footer>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="assets/js/site.js?v=5"></script>
+<script src="assets/js/site.js?v=6"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   // Deep-link support: contact.html?topic=custom
