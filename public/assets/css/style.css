@@ -342,3 +342,6 @@ body.yp-open #toast { bottom: 7.4rem; }
 .founder-split { display:grid; gap:1.6rem; align-items:center; }
 @media (min-width: 760px) { .founder-split { grid-template-columns: 240px 1fr; } }
 .founder-photo { width:100%; max-width:240px; aspect-ratio:4/5; object-fit:cover; border-radius:16px; display:block; }
+
+.card-img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; display:block; margin-bottom:1rem; background:#111; }
+.card-img.contain { object-fit:contain; padding:.6rem; }
