@@ -70,3 +70,23 @@ Supporting copy:
 Keep these identities consistent throughout the website while making their
 relationship clear to customers: YSJ Studio is the business; JINZA is the
 artist behind the music.
+
+## Brand v2 — Dual Brand (owner decision 2026-12-29)
+
+Supersedes the visual identity above where they conflict.
+
+- **YSJ Studio = corporate brand.** Wordmark "YSJ STUDIO" + crimson square,
+  Archivo type, black/white with crimson as restrained accent, light default
+  theme. Used on the company site, vendor/government surfaces, invoices,
+  investor and client materials. No skull, no occult language, no decorative
+  display type on corporate surfaces.
+- **JINZA = artist brand.** The psychedelic samurai skull (red solely in the
+  helmet crest), full expression on covers, releases, socials, and merch.
+  On the company site it appears as creative proof (hero panel, music
+  surfaces), labeled as the artist brand — never as the company mark.
+- Official description (locked 2026-12-29): "YSJ Studio is a creative
+  technology company building original music, games, and digital media — and
+  providing the publishing and technology services that help creators and
+  small organizations grow."
+- Owner refinement same day: show more of the creative side — corporate
+  frame, creative proof visible in the first screen.
